@@ -149,7 +149,7 @@ jobs:
 
           git add Dockerfile
           git commit -m "chore(dockerfile): bump Caddy from ${PINNED} to ${UPSTREAM}"
-          git push origin HEAD:main
+          git push origin HEAD:master
 
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
